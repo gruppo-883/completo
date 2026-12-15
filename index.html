@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progetto Scuola - I 5 Siti e i QR Code</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f0fdf4;
+      color: #0f172a;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      color: #0f766e;
+      font-size: 1.9rem;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #475569;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #0f766e;
+      font-size: 0.78rem;
+      font-weight: bold;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+
+    .qr-img {
+      width: 150px;
+      height: 150px;
+      object-fit: contain;
+      margin: 8px auto 14px;
+      display: block;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .btn-open {
+      display: inline-block;
+      text-decoration: none;
+      background: #0f766e;
+      color: #ffffff;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .btn-open:hover {
+      background: #115e59;
+    }
+
+    .note {
+      font-size: 0.82rem;
+      color: #64748b;
+      margin-top: 22px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Rifiuti, Riuso e Agenda 2030</h1>
+      <p>I 5 siti del progetto con i relativi QR code per l'accesso rapido</p>
+    </header>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="badge">Obiettivo 4 • Plastica</span>
+          <h2>PLASTY</h2>
+          <p>Approfondimento su plastica, raccolta corretta ed educazione allo sviluppo sostenibile.</p>
+          <img class="qr-img" src="plasty.jpg" alt="QR Code PLASTY" />
+        </div>
+        <a class="btn-open" href="plasty.html">Apri PLASTY</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Obiettivo 11 • Carta</span>
+          <h2>CARTY</h2>
+          <p>Approfondimento su carta, cartone e comunità/città sostenibili.</p>
+          <img class="qr-img" src="carty.png" alt="QR Code CARTY" />
+        </div>
+        <a class="btn-open" href="carty.html">Apri CARTY</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Obiettivo 17 • Umido</span>
+          <h2>UMMY</h2>
+          <p>Approfondimento su rifiuti organici, compostaggio e partnership per l'Agenda 2030.</p>
+          <img class="qr-img" src="ummy.png" alt="QR Code UMMY" />
+        </div>
+        <a class="btn-open" href="ummy.html">Apri UMMY</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Obiettivo 12 • Vetro</span>
+          <h2>GLASSY</h2>
+          <p>Approfondimento su vetro e consumo e produzione responsabili.</p>
+          <img class="qr-img" src="glassy.png" alt="QR Code GLASSY" />
+        </div>
+        <a class="btn-open" href="glassy.html">Apri GLASSY</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Strumento Pratico</span>
+          <h2>Contatore & Bacheca Riuso</h2>
+          <p>Stima degli sprechi per oggetto e bacheca per regalare, scambiare o vendere.</p>
+          <img class="qr-img" src="contatore.png" alt="QR Code Contatore e Bacheca Riuso" />
+        </div>
+        <a class="btn-open" href="contatore-bacheca.html">Apri Contatore & Bacheca</a>
+      </article>
+    </div>
+
+    <p class="note">
+      Carica nella stessa cartella su GitHub: <code>index.html</code>, i file HTML dei 5 progetti e le 5 immagini dei QR code.
+    </p>
+  </div>
+</body>
+</html>
